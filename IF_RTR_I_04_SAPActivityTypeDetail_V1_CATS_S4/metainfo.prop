@@ -1,0 +1,5 @@
+#Store metainfo properties
+#Mon Jul 06 19:15:50 UTC 2026
+SAP-MigrationApproach=STANDARD
+SAP-PIPOMigrated=true
+description=System\: SAP_PO, System version\: 7.50, Pattern\: Point-to-Point Synchronous, Migration Approach\: Standard, Type\: Integrated Configuration, PO Artifact Name\: |CATS|SAPActivityTypeDetail_v1_0|http\://telus.com/HR/Inbound||
